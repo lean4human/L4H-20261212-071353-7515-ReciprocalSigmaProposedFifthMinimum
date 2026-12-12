@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "All arguments and divisors in these sums are positive integers, and the reciprocal sum is taken in the rational numbers.",
+      "id": "domains",
+      "lean_fragment": "  let g (k : ℕ) : ℚ :=\n    Finset.sum k.divisors (fun d => 1 / (ArithmeticFunction.sigma 1 d : ℚ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$\\sigma(d)=\\sum_{e\\mid d}e,\\qquad g(k)=\\sum_{d\\mid k}\\frac{1}{\\sigma(d)}.$$",
+      "id": "reciprocal-divisor-sum",
+      "lean_fragment": "    Finset.sum k.divisors (fun d => 1 / (ArithmeticFunction.sigma 1 d : ℚ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Is $N$ the least positive integer $k$ with $\\lfloor g(k)\\rfloor=5$, as Robert Israel proposed?",
+      "id": "fifth-layer-membership",
+      "lean_fragment": "  IsLeast {k : ℕ | 0 < k ∧ Int.floor (g k) = (5 : ℤ)}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Set $N=1188178218523336378848918408000$.\n\nIs $N$ the least positive integer $k$ with $\\lfloor g(k)\\rfloor=5$, as Robert Israel proposed?",
+      "id": "candidate-least-element",
+      "lean_fragment": "  IsLeast {k : ℕ | 0 < k ∧ Int.floor (g k) = (5 : ℤ)}\n    1188178218523336378848918408000",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-31b74bb9f2f2e56c043232f507ab65c80560c183",
+  "reading": {
+    "en": {
+      "contribution": "The formal statement asks whether Israel’s candidate attains the fifth floor level and is at most every positive integer at that level. A smaller witness appears in the sequence data.",
+      "credit": "Robert Israel proposed the candidate on December 24, 2015, in the entry created by Jaroslav Krizek. The extension note credits Hiroaki Yamanouchi with the smaller fifth entry.",
+      "motivation": "The fifth term of the OEIS sequence is the smallest positive integer whose total of reciprocal divisor sums has integer floor five. Israel proposed a specific integer for that term.",
+      "statement": "For a positive integer $k$, define\n\n$$\\sigma(d)=\\sum_{e\\mid d}e,\\qquad g(k)=\\sum_{d\\mid k}\\frac{1}{\\sigma(d)}.$$\n\nSet $N=1188178218523336378848918408000$.\n\nIs $N$ the least positive integer $k$ with $\\lfloor g(k)\\rfloor=5$, as Robert Israel proposed?",
+      "title": "Proposed fifth minimum for reciprocal divisor-sum totals"
+    },
+    "zh": {
+      "contribution": "形式化命题检验 Israel 的候选是否达到第五层，并且小于或等于该层的每个正整数。条目的数列数据给出了更小的见证。",
+      "credit": "Robert Israel 于二〇一五年十二月二十四日在 Jaroslav Krizek 建立的条目中提出第五项候选。增补说明将较小的第五项数值归功于 Hiroaki Yamanouchi。",
+      "motivation": "该数列第五项寻找约数和的倒数之和向下取整为五的最小正整数。Robert Israel 为这一项提出了具体数值。",
+      "statement": "对正整数 $k$，定义\n\n$$\\sigma(d)=\\sum_{e\\mid d}e,\\qquad g(k)=\\sum_{d\\mid k}\\frac{1}{\\sigma(d)}.$$\n\n令 $N=1188178218523336378848918408000$。\n\nRobert Israel 所给的 $N$ 是否为使 $\\lfloor g(k)\\rfloor=5$ 成立的最小正整数 $k$？",
+      "title": "约数和倒数总和的第五层最小元猜测"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-071353-7515-ReciprocalSigmaProposedFifthMinimum",
+  "review_scope": {
+    "boundary_cases": "Zero is excluded from the tested set. One is a positive argument with total one. The fifth floor class includes five and excludes six as possible totals.",
+    "correspondence": {
+      "conclusion": "The proposed integer must itself belong to the fifth floor set and must be at most every member of that set.",
+      "correspondence": "The exponent-one arithmetic divisor function is cast into the rationals before inversion. The floor and positivity tests select the set for the least-element predicate.",
+      "definitions": "The ordinary divisor sum adds all positive divisors of its input. The local function sums their reciprocal divisor sums exactly in the rational numbers.",
+      "hypotheses": "Every eligible argument is a positive integer and has a reciprocal total whose integer floor is five. Both sums run over positive divisors.",
+      "reviewer": "site-review-Tg8En97CHcyM8JVn3kvwZKhPNmvNzkS3xarXdNhfwFY",
+      "scope": "The fifth term fixes Israel’s numeral. The separate common-minimum conjecture quantifies over positive thresholds and asserts existence of a shared least element.",
+      "source_statement": "OEIS A265714 defines each term as the smallest argument at the corresponding floor level. Robert Israel’s signed comment supplies the specific candidate for the fifth term."
+    },
+    "dependencies": "Mathlib supplies natural divisors, the ordinary divisor sum, finite summation, rational division, integer floor, and the least-element predicate.",
+    "domains": "Arguments and divisors are natural numbers subject to positivity where used. The total is rational, its floor is integer, and minimality uses the natural order.",
+    "nonvacuity": "Candidate membership is part of the least-element assertion. The smaller OEIS entry is a positive member by the dated source data and the archival exact calculation.",
+    "preparer": "site-publication-31b74bb9f2f2e56c043232f507ab65c80560c183",
+    "reviewer": "site-review-Tg8En97CHcyM8JVn3kvwZKhPNmvNzkS3xarXdNhfwFY",
+    "source_sha256": "bad06d50b9e9096353564e505d1805060283f5489cde354f884380368d60f192",
+    "target_digest": "d4d6c0ede51090a651793050b4f80d5e4f5abf322042c4ce6f4cdf11722de282"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Robert Israel"
+    ],
+    "locator": "Comments, Robert Israel’s conjectured values of December 24, 2015, the fifth term.",
+    "path": "README.md",
+    "prior_credit": "Robert Israel proposed the fifth term. The sequence data credited to Hiroaki Yamanouchi give a smaller argument at the same floor level, which disproves the proposed minimum.",
+    "revision": "31b74bb9f2f2e56c043232f507ab65c80560c183",
+    "sha256": "bad06d50b9e9096353564e505d1805060283f5489cde354f884380368d60f192"
+  },
+  "source_digest": "bad06d50b9e9096353564e505d1805060283f5489cde354f884380368d60f192",
+  "sources": {
+    "README.md": {
+      "sha256": "bad06d50b9e9096353564e505d1805060283f5489cde354f884380368d60f192"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  let g (k : ℕ) : ℚ :=\n    Finset.sum k.divisors (fun d => 1 / (ArithmeticFunction.sigma 1 d : ℚ))\n  IsLeast {k : ℕ | 0 < k ∧ Int.floor (g k) = (5 : ℤ)}\n    1188178218523336378848918408000\n",
+    "state": "preparing",
+    "target_digest": "d4d6c0ede51090a651793050b4f80d5e4f5abf322042c4ce6f4cdf11722de282"
+  },
+  "target_id": "proposition"
+}

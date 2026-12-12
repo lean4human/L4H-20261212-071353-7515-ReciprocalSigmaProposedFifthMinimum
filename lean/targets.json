@@ -24,6 +24,30 @@
           "value": "第五项的猜测同时要求给定候选达到该层级，并要求该层级中的所有正整数自变量都不小于候选。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero is excluded from the tested set. One is a positive argument with total one. The fifth floor class includes five and excludes six as possible totals.",
+        "correspondence": {
+          "conclusion": "The proposed integer must itself belong to the fifth floor set and must be at most every member of that set.",
+          "correspondence": "The exponent-one arithmetic divisor function is cast into the rationals before inversion. The floor and positivity tests select the set for the least-element predicate.",
+          "definitions": "The ordinary divisor sum adds all positive divisors of its input. The local function sums their reciprocal divisor sums exactly in the rational numbers.",
+          "hypotheses": "Every eligible argument is a positive integer and has a reciprocal total whose integer floor is five. Both sums run over positive divisors.",
+          "reviewer": "site-review-Tg8En97CHcyM8JVn3kvwZKhPNmvNzkS3xarXdNhfwFY",
+          "scope": "The fifth term fixes Israel’s numeral. The separate common-minimum conjecture quantifies over positive thresholds and asserts existence of a shared least element.",
+          "source_statement": "OEIS A265714 defines each term as the smallest argument at the corresponding floor level. Robert Israel’s signed comment supplies the specific candidate for the fifth term."
+        },
+        "dependencies": "Mathlib supplies natural divisors, the ordinary divisor sum, finite summation, rational division, integer floor, and the least-element predicate.",
+        "domains": "Arguments and divisors are natural numbers subject to positivity where used. The total is rational, its floor is integer, and minimality uses the natural order.",
+        "evidence": {
+          "audit_sha256": "44ddc8a8be14d72a65cfd20d269debe35e59084ebc70ae350e7b0abe72d1fb3b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "08e75ff35c0d455c5e8eca65efb0046f6a844ca36cb99161f4916d09f8e5ed81"
+        },
+        "nonvacuity": "Candidate membership is part of the least-element assertion. The smaller OEIS entry is a positive member by the dated source data and the archival exact calculation.",
+        "preparer": "site-publication-31b74bb9f2f2e56c043232f507ab65c80560c183",
+        "reviewer": "site-review-Tg8En97CHcyM8JVn3kvwZKhPNmvNzkS3xarXdNhfwFY",
+        "source_sha256": "bad06d50b9e9096353564e505d1805060283f5489cde354f884380368d60f192",
+        "target_digest": "d4d6c0ede51090a651793050b4f80d5e4f5abf322042c4ce6f4cdf11722de282"
+      },
       "source": {
         "authors": [
           "Robert Israel"
@@ -34,7 +58,7 @@
         "revision": "31b74bb9f2f2e56c043232f507ab65c80560c183",
         "sha256": "bad06d50b9e9096353564e505d1805060283f5489cde354f884380368d60f192"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d4d6c0ede51090a651793050b4f80d5e4f5abf322042c4ce6f4cdf11722de282"
     }
   }
