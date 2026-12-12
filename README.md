@@ -1,3 +1,25 @@
+# Proposed fifth minimum for reciprocal divisor-sum totals
+
+## Original statement
+
+For a positive integer $k$, define
+
+$$\sigma(d)=\sum_{e\mid d}e,\qquad g(k)=\sum_{d\mid k}\frac{1}{\sigma(d)}.$$
+
+Set $N=1188178218523336378848918408000$.
+
+Is $N$ the least positive integer $k$ with $\lfloor g(k)\rfloor=5$, as Robert Israel proposed?
+
+## Source or original work
+
+OEIS A265714, entry by Jaroslav Krizek, internal text, Comments. Comments, Robert Israel’s conjectured values of December 24, 2015, the fifth term.
+
+## Definitions and assumptions
+
+All arguments and divisors in these sums are positive integers, and the reciprocal sum is taken in the rational numbers.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
