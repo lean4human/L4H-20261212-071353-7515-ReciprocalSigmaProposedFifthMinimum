@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero is outside the tested set. The argument one has divisor one and total one and therefore falls outside the fifth floor class.",
+      "clause": "domains",
+      "conclusion": "Rational division gives the exact total to which integer floor is applied. The least-element comparison uses the ordinary natural order.",
+      "definitions": "The local function takes a natural argument and returns a rational total. Its divisor finset lists the positive divisors of a positive argument.",
+      "dependencies": "The target uses the Mathlib natural divisor finset, the natural numbers, and the rationals for the mathematical domains in the manuscript.",
+      "hypotheses": "A positive natural number has a finite divisor set. Each positive divisor has its own divisor one, so its divisor sum is positive.",
+      "nonvacuity": "The least-element condition entails membership. The smaller positive argument supplied by the data has floor five and demonstrates that the set is inhabited.",
+      "quantifiers": "Each tested argument is a natural number subject to strict positivity. Each summation variable ranges over the positive divisors of its input.",
+      "scope_and_credit": "The positive integer interpretation comes from the OEIS sequence definition and its standard divisor-sum notation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The divisor one contributes exactly one. For argument one, the total consists of this single term.",
+      "clause": "reciprocal-divisor-sum",
+      "conclusion": "The local total matches the sum of reciprocal divisor sums in the sequence definition and in Israel’s notation for the function.",
+      "definitions": "Exponent one adds each divisor itself. The cast to the rationals occurs before taking its reciprocal, and the finite sum combines those reciprocal terms.",
+      "dependencies": "Mathlib provides the divisor finset, the exponent-one divisor sum, rational division, and the finite sum in the target.",
+      "hypotheses": "Every positive divisor has a divisor sum of at least one because one is among its divisors. This gives a nonzero denominator.",
+      "nonvacuity": "Every positive argument has divisor one, so there is at least one positive reciprocal term in the total.",
+      "quantifiers": "For each positive argument the outer sum visits every positive divisor, and the inner divisor sum totals every positive divisor of that divisor.",
+      "scope_and_credit": "The sum appears in the sequence definition and in Israel’s signed comment, which illustrates the same definition at prime arguments.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The rational value five is included and six belongs to the next floor class. Zero fails the separate test on the argument.",
+      "clause": "fifth-layer-membership",
+      "conclusion": "The admissible set is exactly the positive fifth floor class from the sequence definition.",
+      "definitions": "The integer floor acts on the complete rational total. The set predicate combines positivity and equality of that floor to five.",
+      "dependencies": "The Lean test uses Mathlib integer floor on a rational, equality in the integers, and strict positivity in the naturals.",
+      "hypotheses": "A member must be positive, with total at least five and strictly less than six. The level is fixed in the set before comparing elements.",
+      "nonvacuity": "The exact total for the smaller fifth entry lies within the fifth floor interval and the entry is positive.",
+      "quantifiers": "The floor membership condition applies to each potential natural argument, including the fixed candidate and every competitor in the least-element property.",
+      "scope_and_credit": "Israel’s fifth proposed value fixes the level in this question. The separate common-minimum problem involves a threshold set as well.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A competitor equal to the candidate satisfies the bound. A strictly smaller member refutes it regardless of the candidate’s own membership.",
+      "clause": "candidate-least-element",
+      "conclusion": "The target asserts attainment and the inclusive lower bound for all eligible competitors. The smaller recorded member disproves the bound.",
+      "definitions": "The numeral is the natural number printed as Israel’s fifth conjectured value. Leastness combines attainment with the ordinary natural order.",
+      "dependencies": "Mathlib provides the ordered natural numbers and the least-element predicate. A disproof can use the smaller witness and its membership.",
+      "hypotheses": "Every competitor is positive and at floor level five. The candidate itself is subject to both conditions through least-element membership.",
+      "nonvacuity": "Membership excludes vacuous leastness for an empty set. The sequence data give a concrete positive member of the selected class.",
+      "quantifiers": "The numeral is fixed. The least-element predicate requires its membership and compares it with every member of the fifth floor set.",
+      "scope_and_credit": "Robert Israel proposed the fifth candidate on December 24, 2015. The sequence extension credits Hiroaki Yamanouchi for the smaller fifth entry.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "08e75ff35c0d455c5e8eca65efb0046f6a844ca36cb99161f4916d09f8e5ed81",
+  "repository": "lean4human/L4H-20261212-071353-7515-ReciprocalSigmaProposedFifthMinimum",
+  "reviewer_operation": "site-review-Tg8En97CHcyM8JVn3kvwZKhPNmvNzkS3xarXdNhfwFY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Reading the sequence definition together with Israel’s signed candidate list accounts for the entire frozen question. The positive integer domain, ordinary divisor sums, rational reciprocals, integer floor level five and exact numeral are preserved. The Lean least-element predicate requires attainment and comparison with every eligible argument. The same OEIS snapshot records a smaller fifth entry credited to Yamanouchi. Its documented exact total provides a counterexample to the lower bound. The frozen target states the conjecture in its original direction.",
+  "source_digest": "bad06d50b9e9096353564e505d1805060283f5489cde354f884380368d60f192",
+  "target_id": "proposition"
+}
