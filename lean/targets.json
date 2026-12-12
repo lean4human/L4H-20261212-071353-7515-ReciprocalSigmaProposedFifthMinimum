@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-071353-7515-ReciprocalSigmaProposedFifthMinimum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $k$, define\n\n$$\\sigma(d)=\\sum_{e\\mid d}e,\\qquad g(k)=\\sum_{d\\mid k}\\frac{1}{\\sigma(d)}.$$\n\nSet $N=1188178218523336378848918408000$.\n\nIs $N$ the least positive integer $k$ with $\\lfloor g(k)\\rfloor=5$, as Robert Israel proposed?",
+          "title": "Proposed fifth minimum for reciprocal divisor-sum totals",
+          "value": "The proposed fifth term requires both attainment at the stated candidate and a lower bound on all positive arguments at that floor level."
+        },
+        "zh": {
+          "statement": "对正整数 $k$，定义\n\n$$\\sigma(d)=\\sum_{e\\mid d}e,\\qquad g(k)=\\sum_{d\\mid k}\\frac{1}{\\sigma(d)}.$$\n\n令 $N=1188178218523336378848918408000$。\n\nRobert Israel 所给的 $N$ 是否为使 $\\lfloor g(k)\\rfloor=5$ 成立的最小正整数 $k$？",
+          "title": "约数和倒数总和的第五层最小元猜测",
+          "value": "第五项的猜测同时要求给定候选达到该层级，并要求该层级中的所有正整数自变量都不小于候选。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Robert Israel"
+        ],
+        "locator": "Comments, Robert Israel’s conjectured values of December 24, 2015, the fifth term.",
+        "path": "README.md",
+        "prior_credit": "Robert Israel proposed the fifth term. The sequence data credited to Hiroaki Yamanouchi give a smaller argument at the same floor level, which disproves the proposed minimum.",
+        "revision": "31b74bb9f2f2e56c043232f507ab65c80560c183",
+        "sha256": "bad06d50b9e9096353564e505d1805060283f5489cde354f884380368d60f192"
+      },
+      "state": "preparing",
+      "target_digest": "d4d6c0ede51090a651793050b4f80d5e4f5abf322042c4ce6f4cdf11722de282"
+    }
+  }
 }
